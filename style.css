@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7f2;
+    color: #3d3028;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #795438;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3d3028;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b47b4c;
+}
+
+/* BERANDA */
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(
+        90deg,
+        #e9d5bd,
+        #faf0e3
+    );
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #a16c43;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #513a2b;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    flex: 1.2;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 280px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: #795438;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #543a27;
+}
+
+/* PROFIL */
+.profil {
+    padding: 80px 10%;
+    background-color: white;
+}
+
+.profil-text {
+    max-width: 700px;
+}
+
+.profil h2,
+.menu h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.profil-text > p:not(.subtitle) {
+    line-height: 1.8;
+}
+
+.info {
+    margin-top: 25px;
+    line-height: 2;
+}
+
+/* MENU */
+.menu {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.menu h2 {
+    margin-bottom: 45px;
+}
+
+.menu h3 {
+    text-align: left;
+    margin: 35px 0 20px;
+    color: #795438;
+    font-size: 23px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    background-color: #ffff;
+    padding: 30px 15px;
+    border-radius: 10px;
+    border: 1px solid #eadfd3;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.menu-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.menu-card h4 {
+    font-size: 18px;
+    margin-bottom: 12px;
+} 
+
+.menu-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.menu-card p {
+    color: #a16c43;
+    font-weight: bold;
+}
+
+.menu-card img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* KONTAK */
+.kontak {
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+    background-color: #e9d5bd;
+}
+
+.kontak h2 {
+    margin-bottom: 15px;
+}
+
+.kontak p {
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #513a2b;
+    color: white;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profil,
+    .menu {
+        padding: 50px 6%;
+    }
+}
+
+@media (max-width: 450px) {
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+}
